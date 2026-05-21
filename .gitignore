@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Build output
+vue-project/dist/
+
+# Replaced local branding assets
+vue-project/public/logo.png
+vue-project/public/smalllogo.png
+
+# Agent runtime
+agent_server/.venv/
+agent_server/memory_store/
+agent_server/logs/
+agent_server/sessions/
+agent_server/reme_store/
+agent_server/tokenizer/
+
+# Local tool/runtime config
+.claude/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*
+!.env.example
+
+# Local config copies
+*config copy*.py
+*config - *.py
+
+# Potential private datasets and generated analysis output
+*.log
+*.csv
+mcp_server/workspace/

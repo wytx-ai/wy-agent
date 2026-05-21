@@ -1,0 +1,23 @@
+<svg width="680" height="180" viewBox="0 0 680 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="WY-Agent">
+  <defs>
+    <linearGradient id="hero-bg" x1="49" y1="28" x2="151" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.48" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="hero-shine" x1="60" y1="34" x2="138" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="180" rx="30" fill="#F8FAFC"/>
+  <path d="M100 22 153.7 53v74L100 158 46.3 127V53L100 22Z" fill="url(#hero-bg)"/>
+  <path d="M100 22 153.7 53v74L100 158 46.3 127V53L100 22Z" fill="url(#hero-shine)"/>
+  <path d="M66 81 83 119 100 74 117 119 134 81" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 54v20M58 131l20-17M142 131l-20-17" stroke="#DDF8FF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="100" cy="51" r="10" fill="#FFFFFF"/>
+  <circle cx="54" cy="134" r="9" fill="#BAF7FF"/>
+  <circle cx="146" cy="134" r="9" fill="#E9D5FF"/>
+  <text x="205" y="88" fill="#0F172A" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="50" font-weight="780" letter-spacing="0">WY-Agent</text>
+  <text x="208" y="126" fill="#475569" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="500">通用智能体平台</text>
+</svg>
